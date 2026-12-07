@@ -45,6 +45,9 @@ This project was created as a fun frontend practice project to explore CSS anima
 **Ayesha Yaseen**
 
 GitHub: [@Ayesha0326](https://github.com/Ayesha0326)
+## 🌐 Live Demo
+
+Check out the live animation: [Solar System Animation](https://solar-system-by-ayesha.vercel.app/)
 
 ---
 
