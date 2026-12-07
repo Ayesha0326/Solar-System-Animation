@@ -1,0 +1,24 @@
+.main-box{
+width:25%;
+box-shadow:0 05px grey,inset 0 0 10px black;
+height:95vh;
+border:1px solid black;
+display:flex;
+}
+.main-box>.box-one{
+width:95%;
+margin-left:2.3% 
+border:1pxsolid black;
+height:92vh;
+margin-top:6px;
+}
+.main-box>.box-one>.box-two{
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    margin-left: 2.5%;
+}
+.main-box>.box-one>.box-two>span{
+display: flex;
+justify-content: space-around;
+}		
